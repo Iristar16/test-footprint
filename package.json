@@ -1,0 +1,14 @@
+{
+  "name": "test-footprint",
+  "version": "0.1.0",
+  "description": "See what a test command leaves behind in explicitly watched directories.",
+  "type": "module",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/Iristar16/test-footprint.git" },
+  "bugs": { "url": "https://github.com/Iristar16/test-footprint/issues" },
+  "engines": { "node": ">=22" },
+  "bin": { "test-footprint": "bin/test-footprint.js" },
+  "scripts": { "test": "node --test test/*.test.js", "demo": "node examples/demo.js" },
+  "files": ["bin", "src", "examples", "docs", "CONTRIBUTING.md", "README.md", "README.zh-CN.md", "LICENSE", "SECURITY.md"],
+  "keywords": ["testing", "ai-agents", "filesystem", "side-effects", "developer-tools"]
+}
