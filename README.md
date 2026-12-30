@@ -139,4 +139,4 @@ Two concrete reports informed the scope: [tests wrote to a real NAS despite pass
 
 Similar tools exist. [Agent Footprint](https://github.com/Amossse/agent-footprint) also wraps commands with filesystem snapshots; [pyfakefs](https://github.com/pytest-dev/pyfakefs) provides a fake filesystem for Python tests. This project focuses on a small, explicit test-side-effect check with no runtime dependencies. It claims neither a new category nor comprehensive protection. See [research notes](docs/research.md) for alternatives and evidence.
 
-MIT licensed. See [LICENSE](LICENSE).
+Source-available under the [MIT + NO ANTHROPIC License (MITNA-1.0)](LICENSE) for the project's original work. This is not an OSI-approved open-source license. Rights already granted under the [previous MIT license](https://github.com/Iristar16/test-footprint/blob/29b592ed9508569f72e3328cd2ab05275bcb21fa/LICENSE) are unaffected.

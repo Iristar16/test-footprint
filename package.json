@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "See what a test command leaves behind in explicitly watched directories.",
   "type": "module",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "repository": { "type": "git", "url": "https://github.com/Iristar16/test-footprint.git" },
   "bugs": { "url": "https://github.com/Iristar16/test-footprint/issues" },
   "engines": { "node": ">=22" },

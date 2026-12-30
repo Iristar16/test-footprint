@@ -131,4 +131,4 @@ npm run demo
 
 已有相近工具：[Agent Footprint](https://github.com/Amossse/agent-footprint) 同样提供命令前后快照；[pyfakefs](https://github.com/pytest-dev/pyfakefs) 为 Python 测试提供模拟文件系统。本项目专注于明确指定路径、无运行时依赖的小型测试副作用检查，不宣称首创或全面防护。详见[调研记录](docs/research.md)、[贡献说明](CONTRIBUTING.md)与[安全说明](SECURITY.md)。
 
-采用 [MIT 许可证](LICENSE)。
+本项目原创内容采用 [MIT + NO ANTHROPIC License（MITNA-1.0）](LICENSE)，属于源码可见许可，并非 OSI 认可的开源许可证。此前已依据 [MIT 许可证](https://github.com/Iristar16/test-footprint/blob/29b592ed9508569f72e3328cd2ab05275bcb21fa/LICENSE) 授予的权利不受影响。
